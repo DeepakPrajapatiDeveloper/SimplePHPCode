@@ -1,0 +1,51 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+.btn {
+  background-color: rgb(89, 61, 214);
+  
+  width: 100px;
+  height: 30px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  margin: 20px;
+  border-color: rgb(111, 111, 177);
+}
+.box {
+  width: 400px;
+  height: 400px;
+  margin: 20px 50px;
+  padding: 70px 60px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px 3px #ccc;
+}
+.header {
+  margin: 0px;
+  padding: 0px;
+  color: rgb(105, 136, 177);
+}
+.temp {
+  margin: 10px;
+}
+.get {
+  color: black;
+  font-size: large;
+  font-weight: 700;
+}
+.name {
+  margin: 0px;
+  padding: 0px;
+  color: rgb(15, 180, 65);
+  text-transform: capitalize;
+}
+.pos {
+  margin-left: 200px;
+}
+.space {
+  height: 200px;
+}
